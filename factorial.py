@@ -1,7 +1,7 @@
-
+#Steevenson Martínez Calculo Factorial de un numero
 def factorial(n):
     if n < 0:
-        return "No existe factorial para negativos"
+        return "No existe factorial para numeros negativos"
     resultado = 1
     for i in range(1, n + 1):
         resultado *= i
