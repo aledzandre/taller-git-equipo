@@ -5,8 +5,7 @@ from primos import es_primo
 from perfectos import numeros_perfectos
 
 def mostrar_menu():
-    print("
---- MENÚ PRINCIPAL ---")
+    print("--- MENÚ PRINCIPAL ---")
     print("1. Calcular Fibonacci")
     print("2. Calcular Factorial")
     print("3. Verificar número primo")
