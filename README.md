@@ -12,11 +12,12 @@ Desarrollar un programa en Python con menú de opciones donde cada integrante im
 - perfectos.py: Función para generar N números perfectos.
 
 ## Roles
-- Estudiante 1: Menú principal.
-- Estudiante 2: Fibonacci.
-- Estudiante 3: Factorial.
-- Estudiante 4: Primos.
-- Estudiante 5: Números perfectos.
+Jhon Alexander Martínez: Implementa el menú principal en main.py .
+José David Martínez: Cálculo de Fibonacci.
+Steevenson Martínez: Cálculo del factorial de un número.
+Ángel Mendoza: Determinar si un número es primo.
+Hernán David Pinto: Generar la serie de los primeros N números perfectos.
+
 
 ## Pasos para ejecutar
 1. Clonar el repositorio.
